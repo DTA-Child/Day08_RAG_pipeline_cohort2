@@ -66,6 +66,11 @@ STOPWORDS = {
 }
 
 
+def has_valid_gemini_key() -> bool:
+    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY", "")
+    return bool(api_key) and not api_key.startswith(("sk-xxx", "xxx", "your-"))
+
+
 def load_golden_dataset() -> list[dict]:
     with open(GOLDEN_DATASET_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -292,9 +297,12 @@ def summarize(rows: list[EvaluationRow]) -> dict[str, float]:
 
 def compare_configs(
     golden_dataset: list[dict],
-    use_gemini_generation: bool = False,
+    use_gemini_generation: bool | None = None,
     record_trulens: bool = False,
 ) -> dict[str, Any]:
+    if use_gemini_generation is None:
+        use_gemini_generation = has_valid_gemini_key()
+
     configs = [
         RagPipeline(
             "A_hybrid_rerank",
@@ -416,7 +424,8 @@ def main() -> None:
     parser.add_argument(
         "--use-gemini",
         action="store_true",
-        help="Call Gemini for generated answers instead of offline citation snippets",
+        default=None,
+        help="Call Gemini for generated answers. By default, Gemini is used when a valid key is available.",
     )
     parser.add_argument(
         "--record-trulens",

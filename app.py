@@ -90,7 +90,7 @@ def main() -> None:
 
         st.divider()
         st.markdown("**Evaluation**")
-        st.code("python group_project/evaluation/eval_pipeline.py", language="bash")
+        st.code("python group_project/evaluation/eval_pipeline.py --use-gemini", language="bash")
         st.code("python group_project/evaluation/eval_pipeline.py --dashboard", language="bash")
 
     st.title("DrugLaw RAG Chatbot")
