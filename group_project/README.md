@@ -120,7 +120,7 @@ Browser UI
 |-----------|------|----------|------------|
 | Vũ Văn Học | 2A202600653 | Code | Hoàn thành |
 | Trần Tiến Đạt | 2A202600978 | Deploy | Hoàn thành |
-| Hồ Trọng Nhật Minh | 2A202600 | Q&A + kết quả test | Hoàn thành |
+| Hồ Trọng Nhật Minh | 2A202600768 | Q&A + kết quả test | Hoàn thành |
 | Nguyễn Đức Thành | 2A202600955 | giao diện  | Hoàn thành |
 
 ---
