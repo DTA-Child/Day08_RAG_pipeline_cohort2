@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Hinh phat cho toi tang tru trai phep chat ma tuy theo Dieu 249 Bo luat Hinh su la gi?",
+    "expected_answer": "Dieu 249 Bo luat Hinh su quy dinh toi tang tru trai phep chat ma tuy co the bi phat tu, voi muc phat phu thuoc vao loai chat, khoi luong va tinh tiet tang nang.",
+    "expected_context": "Bo luat Hinh su 2015, Dieu 249"
+  },
+  {
+    "question": "Nguoi pham toi mua ban trai phep chat ma tuy bi xu ly theo dieu nao?",
+    "expected_answer": "Hanh vi mua ban trai phep chat ma tuy duoc xu ly theo Dieu 251 Bo luat Hinh su, voi cac khung hinh phat tuy theo tinh chat va muc do vi pham.",
+    "expected_context": "Bo luat Hinh su 2015, Dieu 251"
+  },
+  {
+    "question": "Luat Phong chong ma tuy 2021 quy dinh nhung hinh thuc cai nghien nao?",
+    "expected_answer": "Luat Phong chong ma tuy 2021 quy dinh cai nghien tu nguyen va cai nghien bat buoc, trong do cai nghien co the thuc hien tai gia dinh, cong dong hoac co so cai nghien.",
+    "expected_context": "Luat Phong chong ma tuy 2021, Chuong V"
+  },
+  {
+    "question": "Nguoi nghiện ma tuy co trach nhiem gi theo Luat Phong chong ma tuy?",
+    "expected_answer": "Nguoi nghiện ma tuy co trach nhiem khai bao tinh trang nghien, chap hanh bien phap cai nghien va tuan thu quy dinh cua co quan co tham quyen.",
+    "expected_context": "Luat Phong chong ma tuy 2021"
+  },
+  {
+    "question": "Co quan nao co tham quyen lap ho so de nghi dua nguoi vao co so cai nghien bat buoc?",
+    "expected_answer": "Co quan co tham quyen o cap xa va co quan chuc nang lien quan lap ho so de nghi dua nguoi vao co so cai nghien bat buoc theo trinh tu phap luat.",
+    "expected_context": "Luat Phong chong ma tuy 2021; Nghi dinh 116/2021/ND-CP"
+  },
+  {
+    "question": "Chat ma tuy la gi theo Luat Phong chong ma tuy 2021?",
+    "expected_answer": "Chat ma tuy la chat gay nghien, chat huong than duoc quy dinh trong danh muc do Chinh phu ban hanh.",
+    "expected_context": "Luat Phong chong ma tuy 2021, Dieu 2"
+  },
+  {
+    "question": "Tien chat la gi trong phap luat phong chong ma tuy?",
+    "expected_answer": "Tien chat la hoa chat can thiet trong qua trinh dieu che, san xuat chat ma tuy va duoc quan ly theo danh muc cua Chinh phu.",
+    "expected_context": "Luat Phong chong ma tuy 2021; danh muc tien chat"
+  },
+  {
+    "question": "Hanh vi su dung trai phep chat ma tuy co bi nghiem cam khong?",
+    "expected_answer": "Su dung trai phep chat ma tuy la hanh vi bi nghiem cam theo phap luat phong chong ma tuy.",
+    "expected_context": "Luat Phong chong ma tuy 2021, cac hanh vi bi nghiem cam"
+  },
+  {
+    "question": "Gia dinh co vai tro gi trong phong chong ma tuy?",
+    "expected_answer": "Gia dinh co trach nhiem giao duc, quan ly, ho tro thanh vien phong ngua ma tuy va phoi hop voi co quan chuc nang khi co nguoi nghien ma tuy.",
+    "expected_context": "Luat Phong chong ma tuy 2021, trach nhiem gia dinh"
+  },
+  {
+    "question": "Nha truong co trach nhiem gi trong phong chong ma tuy?",
+    "expected_answer": "Nha truong co trach nhiem giao duc kien thuc phong chong ma tuy, quan ly hoc sinh sinh vien va phoi hop voi gia dinh, co quan chuc nang.",
+    "expected_context": "Luat Phong chong ma tuy 2021, trach nhiem co so giao duc"
+  },
+  {
+    "question": "Nguoi to chuc su dung trai phep chat ma tuy bi xu ly theo dieu nao?",
+    "expected_answer": "Nguoi to chuc su dung trai phep chat ma tuy bi xu ly theo Dieu 255 Bo luat Hinh su.",
+    "expected_context": "Bo luat Hinh su 2015, Dieu 255"
+  },
+  {
+    "question": "Van chuyen trai phep chat ma tuy bi xu ly theo dieu nao?",
+    "expected_answer": "Hanh vi van chuyen trai phep chat ma tuy bi xu ly theo Dieu 250 Bo luat Hinh su.",
+    "expected_context": "Bo luat Hinh su 2015, Dieu 250"
+  },
+  {
+    "question": "San xuat trai phep chat ma tuy bi xu ly theo dieu nao?",
+    "expected_answer": "Hanh vi san xuat trai phep chat ma tuy bi xu ly theo Dieu 248 Bo luat Hinh su.",
+    "expected_context": "Bo luat Hinh su 2015, Dieu 248"
+  },
+  {
+    "question": "Nhung nghe si Viet nao tung bi bao chi dua tin lien quan den ma tuy?",
+    "expected_answer": "Cau tra loi can dua tren cac bai bao trong corpus, neu nguon khong xac minh thi phai neu ro khong the xac minh tu nguon hien co.",
+    "expected_context": "Cac bai bao VnExpress, VietNamNet, Lao Dong, VOV ve nghe si lien quan ma tuy"
+  },
+  {
+    "question": "Khi context khong du bang chung, chatbot phai tra loi nhu the nao?",
+    "expected_answer": "Chatbot phai noi ro khong the xac minh thong tin tu nguon hien co thay vi suy doan.",
+    "expected_context": "System prompt Task 10; quy tac chi dung thong tin trong context"
+  }
+]
